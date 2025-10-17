@@ -1,0 +1,116 @@
+{
+  "vocabulary": [
+    {
+      "german": "Haus",
+      "english": "house",
+      "category": "nouns",
+      "difficulty": "A1",
+      "example": "Das Haus ist groß."
+    },
+    {
+      "german": "gehen",
+      "english": "to go",
+      "category": "verbs",
+      "difficulty": "A1",
+      "example": "Ich gehe zur Schule."
+    },
+    {
+      "german": "schön",
+      "english": "beautiful",
+      "category": "adjectives",
+      "difficulty": "A1",
+      "example": "Das Kleid ist schön."
+    },
+    {
+      "german": "essen",
+      "english": "to eat",
+      "category": "verbs",
+      "difficulty": "A1",
+      "example": "Wir essen Pizza."
+    },
+    {
+      "german": "trinken",
+      "english": "to drink",
+      "category": "verbs",
+      "difficulty": "A1",
+      "example": "Ich trinke Wasser."
+    },
+    {
+      "german": "Auto",
+      "english": "car",
+      "category": "nouns",
+      "difficulty": "A1",
+      "example": "Das Auto ist rot."
+    },
+    {
+      "german": "laufen",
+      "english": "to run",
+      "category": "verbs",
+      "difficulty": "A2",
+      "example": "Er läuft schnell."
+    },
+    {
+      "german": "arbeiten",
+      "english": "to work",
+      "category": "verbs",
+      "difficulty": "A2",
+      "example": "Sie arbeitet im Büro."
+    },
+    {
+      "german": "Familie",
+      "english": "family",
+      "category": "nouns",
+      "difficulty": "A1",
+      "example": "Meine Familie ist groß."
+    },
+    {
+      "german": "Freund",
+      "english": "friend",
+      "category": "nouns",
+      "difficulty": "A1",
+      "example": "Mein Freund ist nett."
+    }
+  ],
+  "grammar": [
+    {
+      "question": "Complete the sentence: Ich _____ ein Student.",
+      "options": ["bin", "bist", "ist", "sind"],
+      "correct": "bin",
+      "explanation": "Use 'bin' for first person singular with 'sein'",
+      "difficulty": "A1",
+      "category": "verb_conjugation"
+    },
+    {
+      "question": "Choose the correct article: _____ Hund ist braun.",
+      "options": ["Der", "Die", "Das", "Den"],
+      "correct": "Der",
+      "explanation": "'Hund' (dog) is masculine, so use 'der'",
+      "difficulty": "A1",
+      "category": "articles"
+    },
+    {
+      "question": "Complete: Wir _____ ins Kino gehen.",
+      "options": ["wollen", "will", "willst", "wollt"],
+      "correct": "wollen",
+      "explanation": "Use 'wollen' for first person plural with modal verbs",
+      "difficulty": "A1",
+      "category": "verb_conjugation"
+    },
+    {
+      "question": "Choose the correct form: Das Mädchen _____ spielen.",
+      "options": ["will", "wollen", "willst", "wollt"],
+      "correct": "will",
+      "explanation": "'Das Mädchen' (the girl) is third person singular",
+      "difficulty": "A2",
+      "category": "verb_conjugation"
+    },
+    {
+      "question": "Complete the sentence: _____ du Deutsch?",
+      "options": ["Sprechen", "Sprecht", "Sprichst", "Spricht"],
+      "correct": "Sprichst",
+      "explanation": "Use 'sprichst' for second person singular",
+      "difficulty": "A1",
+      "category": "verb_conjugation"
+    }
+  ]
+}

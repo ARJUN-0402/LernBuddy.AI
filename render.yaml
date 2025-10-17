@@ -1,0 +1,34 @@
+services:
+  - type: web
+    name: lernquest-backend
+    env: python
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "python main.py"
+    autoDeploy: true
+    healthCheckPath: /health
+    envVars:
+      - key: MONGODB_URL
+        fromService:
+          type: mongodb
+          name: lernquest-db
+          property: connectionString
+      - key: DATABASE_NAME
+        value: lernquest
+      - key: SECRET_KEY
+        generateValue: true
+      - key: ENVIRONMENT
+        value: production
+      - key: DEBUG
+        value: false
+      - key: CORS_ORIGINS
+        value: ["https://lernquest-frontend.vercel.app", "https://lernquest-git-main-yourusername.vercel.app"]
+
+  - type: mongodb
+    name: lernquest-db
+    databaseName: lernquest
+    ipAllowList: [] # Only accessible by other services in this project
+
+# Alternative configuration for external MongoDB Atlas
+# envVars:
+#   - key: MONGODB_URL
+#     value: mongodb+srv://username:password@cluster.mongodb.net/lernquest

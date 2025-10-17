@@ -1,0 +1,47 @@
+version: '3.8'
+
+services:
+  # Backend API
+  backend:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - MONGODB_URL=mongodb://mongodb:27017
+      - DATABASE_NAME=lernquest
+      - SECRET_KEY=your-secret-key-here
+      - ENVIRONMENT=development
+      - DEBUG=true
+    depends_on:
+      - mongodb
+    volumes:
+      - ./backend:/app/backend
+      - ./database:/app/database
+    restart: unless-stopped
+
+  # MongoDB Database
+  mongodb:
+    image: mongo:5.0
+    ports:
+      - "27017:27017"
+    environment:
+      - MONGO_INITDB_DATABASE=lernquest
+    volumes:
+      - mongodb_data:/data/db
+      - ./database/sample_data.json:/docker-entrypoint-initdb.d/sample_data.json:ro
+    restart: unless-stopped
+
+  # Redis (optional, for caching)
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    restart: unless-stopped
+
+volumes:
+  mongodb_data:
+
+# Networks
+networks:
+  default:
+    name: lernquest-network
